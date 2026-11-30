@@ -1,0 +1,36 @@
+{
+  "name": "@cipherhouse/stockspread-poolguard",
+  "version": "1.0.0",
+  "description": "24/7 Base B20 (ERC-8056) tokenized stock DEX-vs-Chainlink NAV spread monitor, PoolGuard AMM slippage gate, non-custodial Base DEX swap deep-links, and x402 Base USDC agent SDK.",
+  "type": "module",
+  "main": "./src/poolguard.mjs",
+  "exports": {
+    ".": "./src/poolguard.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/poolguard.test.mjs"
+  },
+  "keywords": [
+    "base",
+    "tokenized-stocks",
+    "erc-8056",
+    "b20",
+    "aerodrome",
+    "uniswap",
+    "x402",
+    "usdc",
+    "slippage",
+    "defi",
+    "ai-agents",
+    "cipherhouse"
+  ],
+  "license": "MIT",
+  "homepage": "https://cipherhouse-stocks.pages.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cipherhouse-hq/stockspread-poolguard.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
