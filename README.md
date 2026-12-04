@@ -1,11 +1,12 @@
 # CipherHouse StockSpread & PoolGuard (Base B20 / ERC-8056)
 
-**Live Radar:** https://cipherhouse-stocks.pages.dev/  
-**x402 Base USDC Settlement Proof:** [`0x9bf9...5737` on BaseScan](https://basescan.org/address/0x9bf9be52795B16B15984Cb031bA26A8718a05737)  
-**Apify Store & MCP Server:** https://apify.com/cipherhouse/hyperliquid-funding-and-stock-spread  
-**License:** MIT
+Pre-trade slippage gate and 24/7 Base DEX vs Coinbase Chainlink NAV spread radar for tokenized stocks — [Open live radar](https://cipherhouse-stocks.pages.dev/).
 
-Open-source pre-trade slippage gate, 24/7 Base DEX vs Coinbase Chainlink NAV spread radar, ERC-8056 corporate-action multiplier verifier, and non-custodial Base DEX swap route builder (Aerodrome & Uniswap) for autonomous AI agents and desks.
+By [CipherHouse](https://cipherhouse-hq.github.io/) · **x402 Settlement Proof:** [`0x9bf9...5737` on BaseScan](https://basescan.org/address/0x9bf9be52795B16B15984Cb031bA26A8718a05737) · **Apify MCP:** [Hyperliquid & StockSpread](https://apify.com/cipherhouse/hyperliquid-funding-and-stock-spread) · **License:** MIT
+
+![StockSpread and PoolGuard radar overview](.github/screenshots/radar-overview.png)
+
+![Live Base B20 tokenized stock matrix](.github/screenshots/b20-stock-matrix.png)
 
 ---
 
